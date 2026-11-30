@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: playground
+  name: wil-playground
   labels:
     app.kubernetes.io/name: playground
     app.kubernetes.io/instance: playground
