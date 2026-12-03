@@ -22,7 +22,7 @@ echo ">>> Waiting for nodes to be ready..."
 kubectl wait --for=condition=Ready nodes --all --timeout=180s
 
 echo ">>> Applying manifest..."
-kubectl apply -f /vagrant/manifest/
+kubectl apply -f /vagrant/confs/manifests/
 
 echo ">>> Waiting for rollout..."
 kubectl rollout status deployment/app1 --timeout=180s
