@@ -32,6 +32,7 @@ The images are on Docker Hub: [`wil42/playground`](https://hub.docker.com/r/wil4
     ├── 00_install_docker.sh
     ├── 01_install_kubectl.sh
     ├── 02_install_k3d.sh
+    ├── 03_install_jq.sh
     ├── 05_create_dev_cluster.sh
     ├── 10_kubectl_check.sh
     ├── 11_install_argo_cd.sh
